@@ -1,0 +1,8 @@
+@"
+target/
+.idea/
+.vscode/
+*.class
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore
