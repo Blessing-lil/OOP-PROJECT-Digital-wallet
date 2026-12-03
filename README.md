@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Digital Wallet & Payment System
 
 A Java 17 command-line wallet application demonstrating object-oriented
@@ -79,3 +80,6 @@ Run the console application from the project root:
 ```powershell
 mvn exec:java
 ```
+=======
+# OOP-PROJECT-Digital-wallet
+>>>>>>> 709ebffcdd64480873e1dedcc7ff9a5e7394f284
